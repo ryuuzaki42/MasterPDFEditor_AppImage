@@ -88,7 +88,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          file: "./app/MasterPDFEditor-*.AppImage; ./app/MasterPDFEditor-*.md5; ./app/MasterPDFEditor-*.zsync; ./app/MasterPDFEditor-*.pdf"
+          file: "./app/Master*.AppImage; ./app/Master*.md5; ./app/Master*.zsync; ./app/Master*.pdf"
           #overwrite: true
           verbose: true
           draft: false
