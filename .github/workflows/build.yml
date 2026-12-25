@@ -77,6 +77,13 @@ jobs:
           md5sum "$fileName" > "${fileName}.md5"
           pwd; ls -lah
 
+          # official AppImage
+          wget -q https://code-industry.net/public/Master_PDF_Editor_${version}-x86_64.AppImage
+          fileName=$(ls Master_PDF_Editor_*-x86_64.AppImage)
+          echo "fileName: $fileName"
+          md5sum "$fileName" > "${fileName}.md5"
+          pwd; ls -lah
+
       - uses: xresloader/upload-to-github-release@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
